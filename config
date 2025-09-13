@@ -1,0 +1,27 @@
+[spotify]
+command=$HOME/.config/i3/spotify_blocklet
+interval=1
+color=#74AEAB
+
+[load]
+label=CPU: 
+command=~/.config/i3blocks/scripts/load.sh
+interval=2
+
+[battery]
+label=BATT:
+command=~/.config/i3blocks/scripts/battery.sh
+interval=30
+
+[network]
+label=wlan0: 
+command=~/.config/i3blocks/scripts/network.sh
+interval=10
+
+[disk]
+command=~/.config/i3blocks/scripts/disk.sh
+interval=60
+
+[datetime]
+command=date "+%Y-%m-%d %H:%M:%S"
+interval=1
